@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Câu Hỏi & Trả Lời</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Khảo Sát Nhanh</h1>
+
+        <div id="question-1" class="question-section">
+            <h2>Bạn thích loại hình giải trí nào nhất?</h2>
+            <div class="answer-buttons">
+                <button class="answer-btn" data-answer="Xem phim">Xem phim</button>
+                <button class="answer-btn" data-answer="Nghe nhạc" data-correct="true">Nghe nhạc</button>
+                <button class="answer-btn" data-answer="Đọc sách">Đọc sách</button>
+            </div>
+            <p class="feedback-text"></p>
+            <button class="next-btn" data-next-question="question-2" style="display:none;">Tiếp theo</button>
+        </div>
+
+        <div id="question-2" class="question-section" style="display:none;">
+            <h2>Bạn muốn du lịch tới đâu vào mùa hè?</h2>
+            <div class="answer-buttons">
+                <button class="answer-btn" data-answer="Núi">Núi</button>
+                <button class="answer-btn" data-answer="Biển" data-correct="true">Biển</button>
+                <button class="answer-btn" data-answer="Thành phố">Thành phố</button>
+            </div>
+            <p class="feedback-text"></p>
+            <button class="next-btn" data-next-question="question-3" style="display:none;">Tiếp theo</button>
+        </div>
+
+        <div id="question-3" class="question-section" style="display:none;">
+            <h2>Bạn có điều gì muốn chia sẻ thêm không?</h2>
+            <textarea id="note-input" placeholder="Hãy viết câu trả lời của bạn ở đây..." rows="5"></textarea>
+            <button class="next-btn" data-next-question="results">Gửi & Xem kết quả</button>
+        </div>
+
+        <div id="results" class="question-section" style="display:none;">
+            <h2>Kết quả của bạn</h2>
+            <p>Dưới đây là các câu trả lời bạn đã chọn:</p>
+            <ul id="answers-list">
+                </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
